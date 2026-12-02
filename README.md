@@ -37,5 +37,5 @@
 - hey at iammatthias dot com
 
 <!-- ff:sync -->
-<sub>synced 2026-12-02 06:39 UTC</sub>
+<sub>synced 2026-12-02 12:34 UTC</sub>
 <!-- /ff:sync -->
