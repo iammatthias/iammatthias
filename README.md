@@ -7,9 +7,9 @@
 ## Latest
 
 <!-- ff:feed -->
-> [manifest.page/ephemeral](https://manifest.page/ephemeral)
+> What is an OS if not a low level “app”? Everything is an app, the app is everything.&#x20;
 
-*2026-11-29 · [permalink](https://iammatthias.com/feed/r1qezumilp)*
+*2026-12-02 · [permalink](https://iammatthias.com/feed/xjczbxn2hd)*
 <!-- /ff:feed -->
 
 ## Recent work
@@ -37,5 +37,5 @@
 - hey at iammatthias dot com
 
 <!-- ff:sync -->
-<sub>synced 2026-12-02 00:51 UTC</sub>
+<sub>synced 2026-12-02 06:39 UTC</sub>
 <!-- /ff:sync -->
