@@ -23,11 +23,11 @@
 ## Daily
 
 <!-- ff:daily -->
-<a href="https://daily.farfield.systems/2026-12-14"><img src="https://daily.farfield.systems/art/2026-12-14.svg" width="480" alt="daily art for 2026-12-14"></a>
+<a href="https://daily.farfield.systems/2026-12-15"><img src="https://daily.farfield.systems/art/2026-12-15.svg" width="480" alt="daily art for 2026-12-15"></a>
 
-*shoal · tarn · 2026-12-14*
+*shoal · heath · 2026-12-15*
 
-[hub](https://daily.farfield.systems/2026-12-14) · [photo](https://daily.farfield.systems/photo/2026-12-14) · [art](https://daily.farfield.systems/art/2026-12-14) · [sudoku](https://daily.farfield.systems/sudoku/2026-12-14) · [wordle](https://daily.farfield.systems/wordle/2026-12-14)
+[hub](https://daily.farfield.systems/2026-12-15) · [photo](https://daily.farfield.systems/photo/2026-12-15) · [art](https://daily.farfield.systems/art/2026-12-15) · [sudoku](https://daily.farfield.systems/sudoku/2026-12-15) · [wordle](https://daily.farfield.systems/wordle/2026-12-15)
 <!-- /ff:daily -->
 
 ## Contact
@@ -37,5 +37,5 @@
 - hey at iammatthias dot com
 
 <!-- ff:sync -->
-<sub>synced 2026-12-14 18:25 UTC</sub>
+<sub>synced 2026-12-15 00:45 UTC</sub>
 <!-- /ff:sync -->
