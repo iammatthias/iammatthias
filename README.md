@@ -15,9 +15,9 @@
 ## Recent work
 
 <!-- ff:writing -->
+- **[Entropy](https://iammatthias.com/posts/1797218711678-entropy)** `posts` · 2026-12-14 — One piece of custom firmware later, and I had a small network of ESPs talking to a node on my homelab over Iroh.
 - **[Passkeys and largeblobs](https://iammatthias.com/posts/1795982955915-passkeys-and-largeblobs)** `posts` · 2026-11-29 — For anything syncing between devices with iCloud Keychain, stay under 1 MB of raw data, compress first, and verify every write.
 - **[The Kettle and the American Dream](https://iammatthias.com/posts/1795466880069-the-kettle-and-the-american-dream)** `posts` · 2026-11-23 — The Kettle is one of the last embodiments of the American Dream.
-- **[This is your sign](https://iammatthias.com/posts/1793118574479-this-is-your-sign)** `posts` · 2026-10-27 — You can add it with one meta tag.
 <!-- /ff:writing -->
 
 ## Daily
@@ -37,5 +37,5 @@
 - hey at iammatthias dot com
 
 <!-- ff:sync -->
-<sub>synced 2026-12-19 00:34 UTC</sub>
+<sub>synced 2026-12-19 06:24 UTC</sub>
 <!-- /ff:sync -->
