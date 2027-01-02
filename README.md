@@ -15,19 +15,19 @@
 ## Recent work
 
 <!-- ff:writing -->
+- **[A Field Guide to Open US Government Data](https://iammatthias.com/posts/1798831827739-a-field-guide-to-open-us-government-data)** `posts` · 2027-01-01 — There is a staggering amount of data available through the US government.
 - **[Snow in the Sierras](https://iammatthias.com/posts/1798566926822-snow-in-the-sierras)** `posts` · 2026-12-29 — The storm this year is a big one, no doubt, but it is bringing magic to the mountains, and this time, I get to share it with my kids.
 - **[Entropy](https://iammatthias.com/posts/1797218711678-entropy)** `posts` · 2026-12-14 — One piece of custom firmware later, and I had a small network of ESPs talking to a node on my homelab over Iroh.
-- **[Passkeys and largeblobs](https://iammatthias.com/posts/1795982955915-passkeys-and-largeblobs)** `posts` · 2026-11-29 — For anything syncing between devices with iCloud Keychain, stay under 1 MB of raw data, compress first, and verify every write.
 <!-- /ff:writing -->
 
 ## Daily
 
 <!-- ff:daily -->
-<a href="https://daily.farfield.systems/2027-01-01"><img src="https://daily.farfield.systems/art/2027-01-01.svg" width="480" alt="daily art for 2027-01-01"></a>
+<a href="https://daily.farfield.systems/2027-01-02"><img src="https://daily.farfield.systems/art/2027-01-02.svg" width="480" alt="daily art for 2027-01-02"></a>
 
-*shoal · moss · 2027-01-01*
+*shoal · graphite · 2027-01-02*
 
-[hub](https://daily.farfield.systems/2027-01-01) · [photo](https://daily.farfield.systems/photo/2027-01-01) · [art](https://daily.farfield.systems/art/2027-01-01) · [sudoku](https://daily.farfield.systems/sudoku/2027-01-01) · [wordle](https://daily.farfield.systems/wordle/2027-01-01)
+[hub](https://daily.farfield.systems/2027-01-02) · [photo](https://daily.farfield.systems/photo/2027-01-02) · [art](https://daily.farfield.systems/art/2027-01-02) · [sudoku](https://daily.farfield.systems/sudoku/2027-01-02) · [wordle](https://daily.farfield.systems/wordle/2027-01-02)
 <!-- /ff:daily -->
 
 ## Contact
@@ -37,5 +37,5 @@
 - hey at iammatthias dot com
 
 <!-- ff:sync -->
-<sub>synced 2027-01-01 18:21 UTC</sub>
+<sub>synced 2027-01-02 00:35 UTC</sub>
 <!-- /ff:sync -->
